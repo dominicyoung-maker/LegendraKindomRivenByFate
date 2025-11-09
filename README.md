@@ -1,0 +1,2 @@
+# LegendraKindomRivenByFate
+Game by meeeeeeeeeeeee. :)
